@@ -1,0 +1,10 @@
+sig: bb3e316eff740175a631f1b5f1e160938a3fa671791f080379dbd039cef87f20a5cf0a358046c7b8c9dd21273ec543f6a50cf5648aa1b39f6448f138efe9830b
+nntp2: 1
+author: 2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9
+id: 55328dc08c0d715d3086041d3de274be
+version: 1
+created: 2026-12-13T21:15:54Z
+type: text/markdown
+title: scratch that
+
+I just wanted to say, if it itches, scratch it.
