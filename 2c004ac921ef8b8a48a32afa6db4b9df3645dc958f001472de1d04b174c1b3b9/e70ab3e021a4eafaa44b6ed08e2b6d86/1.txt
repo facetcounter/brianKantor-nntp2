@@ -1,0 +1,10 @@
+sig: 0e2451fffde24b118c27c585d8a888f4eaa2b40cc84c172430b1077a08ac509ebdddbf78f3b80b786a58f5317f13f6d8200a00aa00c6ac252e36c1785008e30e
+nntp2: 1
+author: 2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9
+id: e70ab3e021a4eafaa44b6ed08e2b6d86
+version: 1
+created: 2026-12-13T20:39:15Z
+type: text/markdown
+title: things are lookin up
+
+want to shout out to my favorites, what a group
