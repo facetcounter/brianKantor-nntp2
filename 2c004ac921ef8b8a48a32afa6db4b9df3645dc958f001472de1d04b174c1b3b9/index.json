@@ -12,16 +12,6 @@
       "refs": [
         "6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368/a4618f8fc05243d3a986db2cb60e3e0b/1"
       ]
-    },
-    "fbb16a4f719f09e0f103b20ec0c231aa": {
-      "versions": {
-        "1": "64090f2f3636059d50ca4b5365a1e7a97303ea8537d924a784d5d456ad42b4ea"
-      },
-      "created": "2026-12-16T23:43:04Z",
-      "type": "application/x-nntp2-reaction",
-      "refs": [
-        "6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368/a4618f8fc05243d3a986db2cb60e3e0b/1"
-      ]
     }
   },
   "files": []
