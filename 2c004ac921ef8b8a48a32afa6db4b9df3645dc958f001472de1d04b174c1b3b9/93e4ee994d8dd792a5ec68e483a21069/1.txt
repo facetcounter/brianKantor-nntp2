@@ -1,0 +1,10 @@
+sig: c5bd50fa8e07a6bdb1d6b0741be3981ad845f7bce4a2ddc17b7068ca166e1fe620b9809ee0977d4815be3f8018442c3945768398ee01a38226e31a836929c903
+nntp2: 1
+author: 2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9
+id: 93e4ee994d8dd792a5ec68e483a21069
+version: 1
+created: 2026-12-18T01:01:44Z
+type: text/markdown
+title: hey everything's peachy
+
+really want to grow some plants
