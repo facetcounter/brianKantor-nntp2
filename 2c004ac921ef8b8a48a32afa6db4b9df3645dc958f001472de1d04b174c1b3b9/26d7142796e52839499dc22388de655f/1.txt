@@ -1,0 +1,10 @@
+sig: 1685353984bdd45b9beeefd9c49352c375ce2e62eca9a257d6695da8268e0de3849410718bd3f442003fe10664dc43b2553d257803a507ba48f6972ae2cecb0d
+nntp2: 1
+author: 2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9
+id: 26d7142796e52839499dc22388de655f
+version: 1
+created: 2026-12-27T00:26:26Z
+type: text/markdown
+title: Y'all the tea!  It's too hot!
+
+Just found out my left hand neighbour plays video games
