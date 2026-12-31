@@ -1,0 +1,9 @@
+sig: 3ad210722af7ff67b0d237ab07b9ab77a40c83f0f4c716232a2c3097d7ce51bff49b2ef9859cb09e7093b2b4f85ef65d71f577e9dd64dcf5d2da10a145418c00
+nntp2: 1
+author: 2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9
+id: 7659a6db02500b08cadfcbf8dddec81a
+version: 1
+created: 2026-12-31T22:28:56Z
+type: text/markdown
+
+for everyone
