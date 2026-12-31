@@ -1,22 +1,7 @@
 {
   "nntp2": 1,
   "author": "2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9",
-  "profile": "ea3b207f0db3dd3fe7025dccc4e931914da89058977ff5d37c6288c660d12e6b",
-  "items": {
-    "aebdfb77cb5a28836ca5eee44d7a1f30": {
-      "versions": {
-        "1": "b61887f87710cf6850ca13b08d2bb3545ece52f951a17fbb33e305e1230e152a"
-      },
-      "created": "2026-12-30T01:22:18.213Z",
-      "type": "application/x-nntp2-private"
-    },
-    "f73e18fcc982622df6f03a48521d4235": {
-      "versions": {
-        "1": "efbf102b7a080856d3d576992355e6613c74e2a380e53969e058ed331dfe1d51"
-      },
-      "created": "2026-12-30T01:46:17.026Z",
-      "type": "application/x-nntp2-private"
-    }
-  },
+  "profile": "b4c06e27bb3baec0516692f9aa3882f0f7f68f23aee3cf698d49971384b99c47",
+  "items": {},
   "files": []
 }
